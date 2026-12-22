@@ -1,0 +1,3 @@
+# Let compliant crawlers read the HTML noindex directive.
+User-agent: *
+Allow: /
